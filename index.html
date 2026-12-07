@@ -2,54 +2,123 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-  <title>Noodle Paws - Download on Google Play</title>
+  <title>Noodle Paws | Cozy Cat Puzzle</title>
 
+  <meta name="description"
+        content="Download Noodle Paws: Cozy Cat Puzzle on Google Play.">
+
+  <!-- Automatic redirect after 2 seconds -->
   <meta http-equiv="refresh"
         content="2;url=https://play.google.com/store/apps/details?id=com.noodlepaws.game">
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
       font-family: Arial, sans-serif;
-      background: #fff7ed;
-      text-align: center;
-      padding: 60px 20px;
+      background: #fff8ef;
       color: #333;
+      text-align: center;
+      padding: 24px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      padding: 35px 24px;
+      background: white;
+      border-radius: 24px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    }
+
+    .game-icon {
+      font-size: 65px;
+      margin-bottom: 15px;
     }
 
     h1 {
-      color: #e67e22;
+      font-size: 30px;
+      margin: 10px 0;
+      color: #d97736;
     }
 
-    .button {
+    h2 {
+      font-size: 17px;
+      font-weight: normal;
+      color: #777;
+      margin-bottom: 30px;
+    }
+
+    .redirect-text {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .play-badge {
       display: inline-block;
+      margin-top: 10px;
+    }
+
+    .play-badge img {
+      width: 210px;
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .footer {
       margin-top: 25px;
-      padding: 16px 30px;
-      background: #28a745;
-      color: white;
-      text-decoration: none;
-      border-radius: 12px;
-      font-size: 18px;
-      font-weight: bold;
+      font-size: 12px;
+      color: #999;
     }
   </style>
 </head>
 
 <body>
 
-  <h1>🐱 Noodle Paws</h1>
+  <main class="container">
 
-  <h2>Cozy Cat Puzzle Game</h2>
+    <div class="game-icon">🐱</div>
 
-  <p>Redirecting you to Google Play Store...</p>
+    <h1>Noodle Paws</h1>
 
-  <p>If the store doesn't open automatically, tap below.</p>
+    <h2>Cozy Cat Puzzle Game</h2>
 
-  <a class="button"
-     href="https://play.google.com/store/apps/details?id=com.noodlepaws.game">
-     🎮 Download on Google Play
-  </a>
+    <p class="redirect-text">
+      Taking you to Google Play...
+      <br><br>
+      If the store doesn't open automatically,
+      tap below.
+    </p>
+
+    <!-- Official Google Play badge -->
+    <a
+      class="play-badge"
+      href="https://play.google.com/store/apps/details?id=com.noodlepaws.game"
+      aria-label="Get Noodle Paws on Google Play">
+
+      <img
+        src="google-play-badge.png"
+        alt="Get it on Google Play">
+
+    </a>
+
+    <p class="footer">
+      Available on Android
+    </p>
+
+  </main>
 
 </body>
 </html>
